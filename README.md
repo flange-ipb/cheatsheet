@@ -1,6 +1,18 @@
 # cheatsheet
 My collection of helpful scripts and code snippets
 
+## Command line
+
+### Clipboard interaction
+
+#### Get clipboard content and pipe it somewhere
+
+`xclip -o -selection c | jq`
+
+#### Paste something into the clipboard
+
+`cat foo.txt | xclip -selection c`
+
 ## GitHub
 
 ### Processing SBOMs
